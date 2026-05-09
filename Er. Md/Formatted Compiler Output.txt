@@ -1,0 +1,3 @@
+C:\Users\Md Meraj\Desktop\code\normal.c	In function 'sum':
+19	7	C:\Users\Md Meraj\Desktop\code\normal.c	[Error] lvalue required as left operand of assignment
+20	3	C:\Users\Md Meraj\Desktop\code\normal.c	[Warning] return makes integer from pointer without a cast

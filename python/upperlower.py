@@ -1,0 +1,11 @@
+m="bharat"
+k=m.capitalize()
+print(k)
+n=m.upper()
+print(n)
+j=m.title()
+print(j)
+print(m.find('e'))
+print(m.index(m))
+print(m.isalpha())
+print(m.isalnum())

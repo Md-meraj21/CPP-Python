@@ -1,0 +1,5 @@
+x=input("Enter the 1st no:")
+a=int(x)
+y=input("Enter the 2nd no.:")
+b=int(y)
+print(a+b)
